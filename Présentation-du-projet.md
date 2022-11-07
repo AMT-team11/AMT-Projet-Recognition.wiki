@@ -1,0 +1,2 @@
+### Objectif
+Ce projet s'appuie sur plusieurs service cloud afin de fournir un produit capable de labeliser des images. Le but est de fournir une API capable de s'adapter à différent fournisseur sans que l'utilisateur ne soit impacté.
